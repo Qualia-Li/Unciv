@@ -1,0 +1,5 @@
+Codex-Review: passed (conflict resolutions in 12 files, gpt-6-astra high)
+Fixed: nearby cities counted once per owned tile in getBestTilesToFoundCity (upstream view-refactor regression; also upstream PR 16084)
+Declined: tile-specific founding conditionals not checked in local site ranking. Upstream dropped them on purpose (comment in getBestTilesToFoundCity); only mod settlers with terrain-restricted FoundCity are affected, and they explore instead of founding.
+Declined-By: Claude (session 01UpoJhBCK3ZmDFx9MdqsbPc)
+Verified: full core/src overlay compiles; headless turn on the 1444 turn-455 save runs all AI moves and VassalManager.endTurn (crashed with NPE before the meetCiv fix)
