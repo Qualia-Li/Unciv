@@ -1,0 +1,6 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (gpt-6-astra, high), review + one verify pass over concert/master..16216d185
+Reviewed-At: 2026-11-23T01:30:00Z
+Fixed: migration took razed married cities' earlier conquest for the marriage (f3bd9cad4); tariff/export-tax payout order reversed vs pricing (16216d185)
+Declined-By: Claude Code
+Declined: old-save migration cannot tell a marriage from a capture of the same city on the same turn (tile history keeps one owner per turn); no record of the marrier exists in such saves, and the cost if wrong is one city's founder (Courthouse, annex unhappiness)
