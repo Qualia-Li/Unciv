@@ -1,0 +1,5 @@
+Codex-Review: passed
+Reviewer: codex gpt-6-astra high
+Fixed: inquisitor on the holy city centre lost guard priority (MEDIUM), in the next commit
+Declined: failed inquisitor purchase returns early and blocks missionaries (MEDIUM). With the holy city held the purchase only fails for want of faith, which is the intended saving; with it lost and no faithful city, missionaries cannot be bought either.
+Declined-By: Claude (resolve, 2026-11-23)
