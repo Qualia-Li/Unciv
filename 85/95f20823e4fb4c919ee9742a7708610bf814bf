@@ -1,0 +1,10 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (gpt-6-astra, high), range concert/master..2e4462c3b in 3 patches plus one verify pass
+Reviewed-At: 2026-11-24T05:18:29Z
+Fixed: strategic purchases not charged to order funds; negative non-trade income clamped in order funds (6188e63b9, 2e4462c3b)
+Fixed: improved/replaced/pillaged resource tiles not re-routed before rebuy (985b04b0e, 2e4462c3b)
+Fixed: sub-vassal city-state took its old master's techs; failed conversion freed the vassal (85572e5f5)
+Fixed: World tab listed cities of unmet nations (893d85aad)
+Declined-By: Claude Code
+Declined: demand signature misses a sold resource-consuming building and unit moves; corrected by the next turn's buying, cost one turn of slightly wrong delivery
+Declined: World tab may list a met nation's city founded on an explored tile after the viewer left; native overview shows comparable known-civ data
