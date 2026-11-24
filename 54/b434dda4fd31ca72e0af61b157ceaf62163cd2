@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-11-24T07:54:07Z
+Fixed: science deficit used fractional gold while the treasury settles on Int (fixed in b28c48611)
