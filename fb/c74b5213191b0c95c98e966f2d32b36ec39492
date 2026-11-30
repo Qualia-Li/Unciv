@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (fix round of cc341315d's review; verification pass skipped: CustomsCityTests pins the sea case in all three route searches)
+Reviewed-At: 2026-11-30T09:34:56Z
+Fixed: tariff at sea goes to the landing port, export tax to the seller's last land city
