@@ -1,0 +1,27 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (gpt-6-astra, high), net diff 0a091337f..21d9c80d6 in batches: trade-a1, trade-a2, dipl-a, dipl-b, units, trade-b, misc, religion
+Reviewed-At: 2026-11-30T09:24:15Z
+Fixed: trade hops (religion/science along routes) were lost on every game clone — e7cc5af3d
+Fixed: Free Trade did not halve import-point tariffs — 8e8d5cac3
+Fixed: Harbour near-miss gain credited cuts the direct leg skips — d20af0912
+Fixed: a new settler order deleted its own reserved site — 2887e208a
+Fixed: a majority changed by a pressure tie-break skipped adoption and stat refresh — 833bcf9d2
+Declined-By: Claude Code
+Declined: coastal site price and remaining range taken from different ports (TradeMarket site search) — AI settler-site distance estimate only; off by one sea leg at most, the settler's own route search decides
+Declined: site-distance search passes beside transit cities without their cut — AI estimate of a site's distance unhappiness, understated by one cut where a road skirts a city; no rule or payment reads it
+Declined: saved routes may attribute a second Feitoria's sale to the first's path — tool/history record only, no gameplay reads it
+Declined: Harbour valuation treats a canal split of one sea link as removable calls — AI Harbour estimate on canal links only; worst case one AI Harbour built early
+Declined: capitulation leaves the master at peace with its former union partners still fighting the new vassal (joinedWars snapshots side() before makeSeparatePeace) — rule question for Quanlai: the separate-peace rule says the master may buy the union's peace as a third party, the 2026-11-30 Civ IV rule says the master joins its vassal's wars; not changed until he decides
+Declined: pre-capture keepWorth never weighs puppeting an enemy city — war-score forecast only; the keep/raze decision after capture weighs both
+Declined: annex valuation reads a puppet's yields with the native -25% science/culture — undervalues annexation by a quarter of science and culture; AI annex timing only
+Declined: Free Trade's value reads the ledger of the previous settlement right after enactment or repeal — one turn's AI proposal valuation, corrected at the next settlement
+Declined: unsited settler orders live in memory and are lost on reload — documented ponytail; a reload re-searches
+Declined: the settler gate finding no site blocks settlers for a term — the documented second cause in hadSitelessSettlerRecently (e22c17d1b)
+Declined: unreachable-camp cache not invalidated when a blocker dies mid-turn — within one turn only
+Declined: worker construction choice rebuilds Basis.gains per city — unmeasured; runs only when a city chooses a construction
+Declined: migration's cached route search keeps an old price ceiling — migration constant is off
+Declined: workers without charges count as no capacity in workLeft — every civ1000 worker and slave has charges
+Declined: overlapping formation regions can hide a second city's formation value — needs two named region cities within 2 hexes; AI valuation only
+Declined: missionary target filter uses the native getPressureDeficit, which passes no-majority cities — spends otherwise idle faith only
+Declined: tie-break recursion guard skips a tied neighbour's per-turn pressure — tie inside a tie on adjacent cities; the city stays without a majority one more turn
+Declined: missionary opinion gain assumes the shared-religion bonus — AI estimate of +5 opinion; spends idle faith
