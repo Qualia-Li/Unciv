@@ -1,0 +1,11 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (gpt-6-astra, high), net diff 0a091337f..21d9c80d6 in batches: trade-a1, trade-a2
+Reviewed-At: 2026-11-30T09:24:15Z
+Fixed: trade hops (religion/science along routes) were lost on every game clone — e7cc5af3d
+Fixed: Free Trade did not halve import-point tariffs — 8e8d5cac3
+Fixed: Harbour near-miss gain credited cuts the direct leg skips — d20af0912
+Declined-By: Claude Code
+Declined: coastal site price and remaining range taken from different ports (TradeMarket site search) — AI settler-site distance estimate only; off by one sea leg at most, the settler's own route search decides
+Declined: site-distance search passes beside transit cities without their cut — AI estimate of a site's distance unhappiness, understated by one cut where a road skirts a city; no rule or payment reads it
+Declined: saved routes may attribute a second Feitoria's sale to the first's path — tool/history record only, no gameplay reads it
+Declined: Harbour valuation treats a canal split of one sea link as removable calls — AI Harbour estimate on canal links only; worst case one AI Harbour built early
