@@ -1,0 +1,6 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-11-30T10:10:44Z
+Declined-By: Claude Code
+Declined: budget clipping can raise by less than the step — pre-existing and intended: a bidder never offers more than its budget left, and a raise that leaves the price unchanged is refused; cost if wrong: a poor buyer wins a copy a step cheaper.
+Declined: nonpositive configured steps — the only table is civ1000 Trade's (2, 1, 0.5, 0.25); cost if wrong: a mod author's zero step drops a tied bidder.
