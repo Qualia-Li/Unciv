@@ -1,0 +1,6 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-11-30T08:58:09Z
+Fixed: DirectShipping kept the geographic chokepoint test; only premium eligibility depends on the owner already charged
+Declined-By: Claude Code
+Declined: premium history is not part of the route search state, so an equal-cost tie through another owner may drop a prepaid premium — the same per-route approximation tariffedOnPath already makes; widening the state would multiply the search; wrong only on exact ties, by one cut
