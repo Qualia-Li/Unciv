@@ -1,0 +1,11 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (gpt-6-astra, high), net diff 0a091337f..21d9c80d6 in batches: units, trade-b
+Reviewed-At: 2026-11-30T09:24:15Z
+Fixed: a new settler order deleted its own reserved site — 2887e208a
+Declined-By: Claude Code
+Declined: unsited settler orders live in memory and are lost on reload — documented ponytail; a reload re-searches
+Declined: the settler gate finding no site blocks settlers for a term — the documented second cause in hadSitelessSettlerRecently (e22c17d1b)
+Declined: unreachable-camp cache not invalidated when a blocker dies mid-turn — within one turn only
+Declined: worker construction choice rebuilds Basis.gains per city — unmeasured; runs only when a city chooses a construction
+Declined: migration's cached route search keeps an old price ceiling — migration constant is off
+Declined: workers without charges count as no capacity in workLeft — every civ1000 worker and slave has charges
