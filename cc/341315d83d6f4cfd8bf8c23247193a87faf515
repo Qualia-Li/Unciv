@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-11-30T09:34:56Z
+Fixed: MEDIUM sea routes paid customs to cities whose waters they only sailed past (fixed in fbc74b521)
