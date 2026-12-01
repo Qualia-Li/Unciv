@@ -1,6 +1,6 @@
 Codex-Review: passed
 Reviewer: OpenAI Codex CLI (gpt-6-astra, high)
 Reviewed-At: 2026-12-01T08:07:16Z
-Fixed: Sell in the capture popup failing silently when the buyer withdrew (fd7b08a61)
+Fixed: Sell in the capture popup failing silently when the buyer withdrew (66753d630)
 Declined-By: Claude Code
 Declined: sale price recomputed after puppeting differs from the quote - the quote is an estimate; the buyer pays its bid for the city as it is
