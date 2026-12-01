@@ -1,0 +1,17 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-01T04:16:42Z
+Fixed: (87cc4b053) capture at the unhappy limit razed without weighing a better sale when razing already beat keeping (5201be639)
+Fixed: (87cc4b053) purchase valuation charged rising risk for a city that cannot leave when no held city can (1ab3ab836)
+Fixed: (87cc4b053) allyReach took the enemy city nearest the vassal's capital, not nearest its cities (601250d43)
+Fixed: (87cc4b053) migration subtracted the unmodified city-state food gift from bonus-modified food (7226b1058)
+Fixed: (87cc4b053) happiness-building choice missed city religion per-building bonuses and overvalued partly capped happiness (3f122e001)
+Declined-By: Claude Code
+Declined: recapturing a city the attacker founded skips disposeCapture (direct annex) - rule question whether retaking one's own city is a "capture" to sell; cost if wrong: an AI keeps its own retaken city at -5 or worse
+Declined: colony-grant package misses a luxury shared only by departing cities (fa2a38fa2) - AI grant valuation, undervalues keeping by one luxury in that case; per-city cityWorth exclusion set would be a wider change
+Declined: crisis planOf reads ordinary values with current holdings for states joining after the auction - late joiners only, no worse than before 18551c0c3 (ordinary was 0); one turn's crisis bids
+Declined: migration lastHungry not saved - documented in 7226b1058; affects only the 5 turns after a load
+Declined: switchToHappinessBuildingIfUnhappy keeps a happiness building already under way - deliberate, avoids churn between happiness buildings
+Declined: policyHappiness ignores unique conditionals - no G&K or civ1000 policy carries a conditional happiness unique (checked)
+Declined: unit-hire march estimate uses aerial distance over base movement and the start tile's supply - AI price estimate; a path search per candidate would cost turn time
+Declined: TurnRecord keeps 8 characters of city UUIDs - 32-bit prefix, collision odds about 1e-4 at 1000 cities; chart labels only
