@@ -1,0 +1,6 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (gpt-6-astra, high)
+Reviewed-At: 2026-12-01T08:07:16Z
+Fixed: resaleWait == 0 excluded sale after the wait expired (5ae6ceb89)
+Declined-By: Claude Code
+Declined: AI capture options omit returning a city to a destroyed city-state - commit documents "return to a living founder"; resurrecting city-states is a rule choice for the user
