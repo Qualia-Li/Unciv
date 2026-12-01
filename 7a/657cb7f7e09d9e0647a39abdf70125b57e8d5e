@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (gpt-6-astra, high)
+Reviewed-At: 2026-12-01T08:07:16Z
+Fixed: AI master's union defence vote called before its own defend decision (ffad9e45c)
