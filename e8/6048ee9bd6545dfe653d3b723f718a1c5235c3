@@ -1,6 +1,6 @@
 Codex-Review: passed
 Reviewer: OpenAI Codex CLI (gpt-6-astra, high)
 Reviewed-At: 2026-12-01T08:07:16Z
-Fixed: hirePlan counted ships at full force against a shortfall that counts them at half (d2df119ca)
+Fixed: hirePlan counted ships at full force against a shortfall that counts them at half (a73870012)
 Declined-By: Claude Code
 Declined: two-hires-per-turn cap reset between callers - the cap no longer exists (hirePlan is uncapped, weighed by SecurityAutomation)
