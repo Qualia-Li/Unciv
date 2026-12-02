@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (Phase 1 on e05e4644d..d6fa66f7f; Phase 3 skipped: HTTP 429, fixes pinned by Gradle unit tests and 7-save replays)
+Reviewed-At: 2026-12-02T00:20:15Z
+Fixed: VassalManager.clone() preserves netHappinessRecord; TradeMarket persists/clones crisisLuxuryHappiness; TradeMarket.luxuryCopiesVia() scales by copyFactor(civ); VassalManager.holding() cache key & invalidation + expectedLoss real city list cap (in 084dadaf6)
