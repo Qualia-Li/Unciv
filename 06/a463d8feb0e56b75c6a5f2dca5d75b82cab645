@@ -1,0 +1,6 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (gpt-6-astra, high)
+Reviewed-At: 2026-12-03T06:38:09Z
+Fixed: DistantSettlementAutomation.instantSiteLuxuryHappiness visibility/buildable-improvement match; affordableMarketLuxuryRelief providesResources and cap filter; UnitAutomation garrison pin moved above Scout land-explorer branch
+Declined-By: Claude Code
+Declined: VassalManager.capitalMoveConnectionHappinessDelta continent/harbor heuristic — full road-graph BFS on every proclamation/capital check adds turn latency for an AI estimate; cost if wrong is a minor overstatement of post-move Meritocracy happiness only when moving to an unroaded city on a continent with unroaded cities
