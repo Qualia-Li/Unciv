@@ -1,0 +1,5 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-05T11:31:06Z
+Fix-Commit: 1ee159b46c8dd96274e987d6565902a5bbe38998
+Fixed: Restore raised major colors after reload following proclamation, demotion, and elevation
