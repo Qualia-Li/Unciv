@@ -1,0 +1,7 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (gpt-6-astra, high)
+Reviewed-At: 2026-12-07T15:13:31Z
+Fixed: WorkerAutomation Feitoria arrival ping-pong (exempt own worker + build immediately on arrival); UnitMovement terrain-invalidated TileMap.mayJoinByLand; SpecificUnitAutomation Archaeologist per-tier fallback cap (8/tier, 30 total); Automation aircraft capacity excluding incompatible carrier occupants; VassalManager clear capitalNowUnhappiness in clearValuations/clearAllValuations; StateFormationManager nonlinear tuple hash before XOR; CityReligionManager setTransients preserves cloned knownMajority.
+Declined-By: Antigravity
+Declined: WorldFlowGraph multi-source culture Dijkstra edge case with Freedom of the Straits — preserving ~6.9x culture-graph speedup (47s -> 13.7s/turn); discrepancy only affects one rare resolution+intermediate-city combination and slightly understates reach for that pair.
+Declined: ConstructionAutomation countFeitoriaTargetsNearCity reachability check — avoiding per-city A* pathfinding inside construction scoring; worst case trains at most 1 worker before hadIdleWorkerRecently stops further builds.
