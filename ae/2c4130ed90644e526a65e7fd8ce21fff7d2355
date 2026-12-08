@@ -1,0 +1,8 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent (8-chunk parallel backlog review)
+Reviewed-At: 2026-12-08T06:56:25Z
+Fixed: DiplomacyAutomation.offerPeaceTreaty caps askForPeace demands against city-states by cityStateWarLoss
+Fixed: ConstructionAutomation.resumeSpaceshipPartIfStored checks isBuildable with queueWithoutOneOf(name) so queued limit-1 SS parts resume
+Fixed: TradeMarket.buy caps spaceReservedAtSource to leave room for a civ's own active ss| bids in the auction
+Fixed: WorldFlowGraph.culturalReach aligns OB/Denunciation/FreeTrade direction with cultDutyMatrix; buildSnapshot clears naval threats when prev == null; return-ship sea edges check vCiv naval blockades
+Fixed: ReligionManager reconciles religionState in setTransients, preserves pending founding/enhancing state in onHolyCityCaptured, and blocks founding during EnhancingReligion
