@@ -1,0 +1,7 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent
+Reviewed-At: 2026-12-08T02:31:53Z
+Fixed: Align Ideologies.freeTenetValue T+1 revolution check with spendFreeTenets/aiDecide (hapCost, realizedTenetHappiness, conservative slotCost)
+Fixed: Apply CityStats.populationUnhappinessPerCitizen() multiplier in NextTurnAutomation.policyHappiness for Specialists
+Fixed: Allow Remove Jungle on Jungle+Bananas for Brazil when unique improvement has CannotBuildOnTile [resource]
+Fixed: Guard PolicyManager.adopt auto-completion on PolicyBranchType.BranchComplete
