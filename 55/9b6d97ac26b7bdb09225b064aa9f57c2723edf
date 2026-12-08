@@ -1,0 +1,7 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent
+Reviewed-At: 2026-12-08T03:27:07Z
+Fixed: Inspect full shortest path in pathCrossesAttritionWaterAtPeace (eliminating inland coast-bounce loop) and prioritize same-landmass cities via TileMap.mayJoinByLand
+Fixed: Iterate distance-2 candidates in tryPrepare using failedSearchRegion() so split/obstructed coasts do not drop reachable cities
+Fixed: Prevent safe own-Coast units from stepping into attrition water while keeping UnitSupply-disabled/NoSupplyAttrition civs unrestricted
+Fixed: Use landUnitInWater (isLandUnit && here.isWater) so amphibious canMoveOnWater units also disembark from Coast
