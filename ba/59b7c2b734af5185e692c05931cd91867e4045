@@ -1,0 +1,6 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI (gpt-6-astra, high)
+Reviewed-At: 2026-12-16T07:38:27Z
+Fixed: ignore zero-food non-avoiding cities in readyToGrow and charge occupied cities 1.34x citizen rate (in 39d1f83ace43c500190c1cf8f776c732dd5de6de)
+Declined-By: Antigravity
+Declined: recalculate readiness after disabling avoidGrowth on non-ready cities — pragmatic AI heuristic; at liveHappy > 0 an extra +1 pop shifts happiness by ~1 and self-corrects next turn at liveHappy <= 0
