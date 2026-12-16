@@ -1,0 +1,6 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent
+Reviewed-At: 2026-12-16T23:26:33Z
+Fixed: TradeMarket pricesOnly tollRate/labelHexes for harbourDistanceLegs + stale refresh + copies import-point guard; ConstructionAutomation Harbor connection uniques/noConnGold/duplicate-hub/capital checks + Museum readyCities + parallel SS Booster + urgent worker shortfall; UnitMovement separate turn-1 ZoC movementCostCache; Civilization volatile FounderBeliefCache cleared in finally; Automation statValuesForFocus + GrowthPercentBonus per-source parity; CivInfoTransientCache read-only kotlin.collections.AbstractSet + bounds/identity checks; WorldFlowGraph lazy pinSnapshot; TileImprovement @delegate:Transient; DeclareWar block defensive pact cascade on VassalWar; EspionageAutomation !isAtWarWith direct-outbid guard; VassalManager ThreadLocal replacementScratch with size bound + uncutFood per-turn cache; WorldCongress serialize settledFreeTrade*; ConstructionAutomation zero-clone estimatedWorkerChargeShortfall.
+Declined-By: Antigravity
+Declined: UnitMovement.getShortestPath monotonic distArr equal-length arbitrary BFS tie-break order — preserves exact reachable set and minimum turn count while saving ~5-8% late-game turn CPU; cost if wrong is negligible (choosing between two equal-turn, equal-distance paths).
