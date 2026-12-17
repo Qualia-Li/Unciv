@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent
+Reviewed-At: 2026-12-17T23:57:54Z
+Fixed: Use ruleset.policyBranches.values for Purity @Readonly; exclude BranchComplete and enforce Unavailable/OnlyAvailable + cross-branch availability + cycle guard in prerequisiteChain; filter amount>0 and distinct on BonusHappinessFromLuxury; match CityStats distanceUnhappiness/occupied base in UnhappinessFromCitiesPercentage; guard achievableGarrisons on happiness>0f and count negative intermediates.
