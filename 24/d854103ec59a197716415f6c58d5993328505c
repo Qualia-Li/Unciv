@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent
+Reviewed-At: 2026-12-17T23:35:55Z
+Fixed: Short-circuit dest == unit.getTile() || canReachInCurrentTurn(dest) before heavy canReach(dest) in tryAdvanceTowardsCloseEnemy (avoids surrounded-tile false negative and per-candidate BFS overhead).
