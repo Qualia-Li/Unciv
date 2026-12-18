@@ -1,0 +1,1 @@
+Reviewed by independent research subagent 5e5ac344; all 4 findings fixed (bordering camp joinChance weighting, min border city defense, conquestShare overflow guard); 8/8 test suites green.
