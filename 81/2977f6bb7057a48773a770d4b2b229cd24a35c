@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent (949a6f28)
+Reviewed-At: 2026-12-18T11:51:24Z
+Fixed: Added global StatsFromTradeRoute valuation across exporting/connected cities in ConstructionAutomation.getBuildingStatsFromUniques (MEDIUM); cleaned stale non-trade comment in CityStats.kt (LOW); added ExtraTradeRoutes doubling assertion in StrategicValuationTests.kt (LOW); TradeMarket.abroadCache keyed by paid reference identity. All targeted JUnit suites green.
