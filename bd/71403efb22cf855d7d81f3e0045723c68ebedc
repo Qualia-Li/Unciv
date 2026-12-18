@@ -1,0 +1,1 @@
+Reviewed by independent research subagents 0b90ca15 & 7786de6b; all findings fixed (routes.isEmpty downward cap, exception-safe queue finally cleanup, cross-owner India 2/3 cap); 16/16 test suites green.
