@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent (ead5c7ae + 432ab406)
+Reviewed-At: 2026-12-18T11:33:49Z
+Fixed: Removed dead TradeRouteCounts.cityStateBuyers and updated KDoc; added 10-CS (+50%) cap to Countables.CityStateTradeRoutes; verified ExtraCopiesPerFirstLuxury parity across tilePortions and luxuryRouteIndex.supplyByKindAndSeller; all 7 targeted JUnit test suites green.
