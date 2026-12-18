@@ -1,0 +1,4 @@
+reviewed-by: antigravity-research-743d6ac6
+verdict: clean
+date: 2026-12-18
+tests: com.unciv.logic.automation.unit.*, InsolvencyAndUnitWasteTests, Game35PrefAndPerfTest, Game35AiFixesTest, Game36AuditFixesTest (BUILD SUCCESSFUL)
