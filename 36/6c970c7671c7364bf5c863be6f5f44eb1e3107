@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent (cdef25ea)
+Reviewed-At: 2026-12-18T12:13:40Z
+Fixed: Stripped duplicate World Wonder on city transfer in CityConquestFunctions.removeBuildingsOnMoveToCiv so no civ can double-stack a captured duplicate (MEDIUM); tightened QuestTargetHelpers.getWonderToBuildForQuest challenger check to isBuiltOrBeingBuilt (LOW); verified Morocco 10-partner Gateway to Africa cap (CLEAN). All city, trade, countable, and validator tests green.
