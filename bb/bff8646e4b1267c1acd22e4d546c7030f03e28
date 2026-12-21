@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-21T18:36:50Z
+Verified through bbbff8646 and upstream 1abe4802a. Ordered city slots, transfer, deferred grants, reduced allowances, legacy saves. Private 19/19 and upstream 17/17 tests passed.
