@@ -1,0 +1,5 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T03:12:12Z
+Declined-By: Antigravity
+Declined: EnginePerfEquivalenceTests.kt:698-712 LOW treasury invalidation test does not assert nearCs bid before draining gold — test-only assertion strength, no production bug.
