@@ -1,1 +1,8 @@
 Reviewed by independent subagent 72a50ab3 (all 5 findings fixed; 691/691 Gradle automation + civilization + trade tests passing).
+
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
+Fixed: NextTurnAutomation.kt:495-523 MEDIUM skip unreachable 2+-hop luxury tiles before consuming creditedFirstLux (a0b11f07e).
+Declined-By: Antigravity
+Declined: VassalManager.kt:3973-4130 MEDIUM buyer lacking extraction tech retaining historical luxury meanTrade, domestic consumption displacing exports before unsold copies, current-owner tilePortions, and NextTurnAutomation.kt:459-473,498 LOW city-center hypothetical improvement yield — AI city-sale and tech-priority valuation approximations; cost if wrong is minor AI pricing/research-weight delta.
