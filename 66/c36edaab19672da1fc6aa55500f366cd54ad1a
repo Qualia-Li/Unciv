@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent
+Reviewed-At: 2026-12-22T17:34:05Z
+Fixed: UseGoldAutomation.kt:268 check reserve-adjusted cash against plan.upfront and VassalManager.kt:2141 coerceAtLeast(1) on MarriageGoal.ret denominator (see d28e0c49b).
