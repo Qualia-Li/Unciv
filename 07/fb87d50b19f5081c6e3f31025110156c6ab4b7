@@ -1,0 +1,5 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T03:12:12Z
+Declined-By: Antigravity
+Declined: VassalManager.kt:1723,1755 LOW eager reachLookup(vassal) populates reachCache even when all enemies have 1 city — AI valuation heuristic already uses a 3-turn reachCache TTL; cost if wrong is at most 1-2 turns of normal cache-window drift.
