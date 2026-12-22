@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
+Fixed: DistantSettlementAutomation.kt:361-367 MEDIUM unhappy settler at destination now calls tryRunAwayIfNeccessary before returning WAITING, preserving automatedCityDestination (a0b11f07e).
