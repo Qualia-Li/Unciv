@@ -1,0 +1,6 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T03:12:12Z
+Declined-By: Antigravity
+Declined: TradeMarket.kt:1720-1723,2772 LOW polynomial harbourHash collision in pointLinks key — implausible in play (requires destroying two harbours and building one at colliding exact indices within the 3-turn TTL without clearLinkCaches(); strictly stronger than prior harbourCount); cost if wrong is 1-2 turns of stale import links.
+Declined: EnginePerfEquivalenceTests.kt:837-855 MEDIUM WorldFlowGraph test shares market instance and Harbor test checks finite price — test-only assertion strength, no production bug.
