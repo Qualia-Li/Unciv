@@ -1,0 +1,6 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T03:12:12Z
+Fixed: TradeMarket.kt:555,1669 guard toDensePrices() and merge() city-tile propagation with nodeMap/tileToNode == node so city-owned import points retain their own node price (see fix commit 2b1a1c46a)
+Declined-By: Antigravity
+Declined: EnginePerfEquivalenceTests.kt:626-650 LOW test accepts Float.MAX_VALUE on both sides — test-only assertion strength, no production bug (and 2b1a1c46a regression test asserts reachable buyerCity < Float.MAX_VALUE).
