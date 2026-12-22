@@ -1,1 +1,6 @@
 Reviewed by independent subagent 9c192e76 (all 3 findings fixed and verified with 106/106 Gradle trade + insolvency tests passing).
+
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
+Fixed: TradeMarket.kt:418,4987-4999 HIGH monotonic solvency rebuy passes scaled to active civ count while capping happiness drift at MAX_REBUY_PASSES, and TradeMarket.kt:5471-5480 MEDIUM outflow() charges full producer gold for import points inside buyer waters (a0b11f07e).
