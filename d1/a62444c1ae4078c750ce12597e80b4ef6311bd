@@ -1,1 +1,5 @@
 Test-only commit; engine already allows working Mountains (audit by subagent d1d41d09). 3/3 MountainWorkTest, 133 city tests, 66 UnitMovement, 27 TileImprovementConstruction pass.
+
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
