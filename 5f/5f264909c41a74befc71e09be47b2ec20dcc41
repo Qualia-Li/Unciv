@@ -1,1 +1,6 @@
 Reviewed by independent subagent 72b00544 (all 5 findings fixed and verified with 107/107 Gradle trade tests passing).
+
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
+Fixed: TradeMarket.kt:5236-5248 MEDIUM off-map import-point food exports now debit seller city 1-for-1, TradeMarket.kt:3748-3785 MEDIUM unworked/zero-surplus Bonus Food parts pre-filtered before CITY_ROUTE_OFFERS truncation, and TradeMarket.kt:5006-5029 MEDIUM rebuyIfChanged tracks worked Bonus Food tiles and preTradeFoodSurplus (a0b11f07e).
