@@ -1,1 +1,8 @@
 Reviewed by independent research subagents 0b90ca15 & 7786de6b; all findings fixed (routes.isEmpty downward cap, exception-safe queue finally cleanup, cross-owner India 2/3 cap); 16/16 test suites green.
+
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
+Fixed: VassalManager.kt:3750 LOW reliefUnits now calls city.cityStats.localHappinessCap(civ) for cross-owner accuracy (a0b11f07e).
+Declined-By: Antigravity
+Declined: MotivationToAttackAutomation.kt:602-604,1034-1038 MEDIUM fallback BFS capital-only start/freeSeaPassage (runs only after all <=15-tile city-pair paths fail) and VassalManager.kt:3263-3281 MEDIUM conquest luxury multi-city counting, non-cityBuyers 4-copy cap, current-owner tilePortions, and capped-luxury homeSales — AI war/conquest valuation approximations; cost if wrong is minor AI conquest-score delta.
