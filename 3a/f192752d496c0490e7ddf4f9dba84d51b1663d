@@ -1,1 +1,8 @@
 Reviewed by independent research subagent 0b90ca15; all findings fixed (extraUnits=1 maintenance check, civ-level Polder priority scaled by worked status); 16/16 test suites green.
+
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
+Fixed: InsolvencyAndUnitWasteTests.kt:257-258 LOW useAStarPathfinding assignment moved after TestGame() initialization (a0b11f07e).
+Declined-By: Antigravity
+Declined: ConstructionAutomation.kt:80,84 MEDIUM exact-zero projected gold boundary ignoring proposed unit upkeep and UnitsInCitiesNoMaintenance non-garrisonable naval/air emergency defender — matches TurnManager insolvency boundary (< 0) and narrow edge case (bankrupt civ at war with 0 army, Oligarchy, excess civilian upkeep choosing ship/air); cost if wrong is at most 1 unit trained and disbanded.
