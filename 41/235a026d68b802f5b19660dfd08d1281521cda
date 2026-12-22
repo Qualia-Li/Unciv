@@ -1,1 +1,8 @@
 Reviewed by independent research subagent 7786de6b; all findings fixed (volatile cityListVersion, wrapRadius key, Int overflow guard, distinct IndicatesCapital dedup, cross-owner localHappinessCap); 16/16 test suites green.
+
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
+Fixed: City.kt:161-170 & GameInfo.kt:681-688 MEDIUM CitySpatialIndex strong-reference retention replaced with lightweight identity token (a0b11f07e).
+Declined-By: Antigravity
+Declined: TradeRouteCounts.kt:26-44 MEDIUM cache ignores mid-turn conditional ExtraTradeRoutes bonuses — irrelevant/implausible in Civ V BNW and civ1000 (ExtraTradeRoutes exists only on static wonders Colossus/Petra, invalidated on buildingsVersion and turn); cost if wrong is at most 1 turn of stale cap on a hypothetical conditional mod unique.
