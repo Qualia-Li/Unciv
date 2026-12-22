@@ -2,3 +2,9 @@ reviewed-by: antigravity-research-743d6ac6
 verdict: clean
 date: 2026-12-18
 tests: com.unciv.logic.automation.unit.*, InsolvencyAndUnitWasteTests, Game35PrefAndPerfTest, Game35AiFixesTest, Game36AuditFixesTest (BUILD SUCCESSFUL)
+
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
+Declined-By: Antigravity
+Declined: UnitAutomation.kt:741-754,973-1052 MEDIUM/LOW BFS 4-ring cutoff before canReach, tryHeadTowards water-attrition shortcut, and aerial-distance minimum scout count — perf-bounded AI exploration heuristics (sawBlockedFrontier prevents fail-caching blocked frontiers); cost if wrong is minor scout routing or 1 extra early scout.
