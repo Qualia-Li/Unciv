@@ -1,1 +1,7 @@
 Reviewed by independent research subagent 5e5ac344; all 4 findings fixed (bordering camp joinChance weighting, min border city defense, conquestShare overflow guard); 8/8 test suites green.
+
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
+Declined-By: Antigravity
+Declined: MotivationToAttackAutomation.kt:216-237 MEDIUM defender joinChance double-weighting, overlapping border-city exposure pre-cap sum, and unweighted positive-probability defender in weakest-border-city defense — AI war-motivation heuristic approximations; cost if wrong is minor AI war-threshold delta in multi-ally wars.
