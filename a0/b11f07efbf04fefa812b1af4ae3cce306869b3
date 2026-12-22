@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T23:19:29Z
+Fix commit addressing Codex backlog review of Dec 18-20 commits (203613870..e622b0a07); full Gradle :tests:test (1,742 tests) passed.
