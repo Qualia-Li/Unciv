@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: OpenAI Codex CLI
+Reviewed-At: 2026-12-22T03:12:12Z
+Fixed: TileMap.kt:120 mark neighborEdgeKeyArray @Volatile for safe double-checked publication across concurrent pathfinding threads (see fix commit 2b1a1c46a)
