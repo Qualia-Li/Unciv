@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent (77144025)
+Reviewed-At: 2026-12-23T01:37:11Z
+Notes: Found pagan stateReligion==null guard in alliedHolyMilletGold and NextTurnAutomation; fixed in 340ebd850.
