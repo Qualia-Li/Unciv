@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent (8218b1f0)
+Result: 3 findings fixed (vote-turn ally defense, replyCost<influence, allocation-free unDelegates + single-pass caching)
+Verified: full ./gradlew --no-daemon :tests:test BUILD SUCCESSFUL
