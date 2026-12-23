@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent (cd28beee)
+Reviewed-At: 2026-12-23T01:50:30Z
+Notes: Review fixes for 5f5a5060b and f783158a4 plus regression tests; full 1,755-test suite verified.
