@@ -1,0 +1,2 @@
+Codex-Review: skipped
+Reason: one-line guard (!tile.isImpassible()) on ImprovementBuildableByFreshWater pinned by MountainWorkTest.farmCannotBeBuiltOnFreshWaterMountain; MountainWorkTest + TileImprovementConstructionTests green.
