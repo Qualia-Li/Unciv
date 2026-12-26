@@ -1,0 +1,3 @@
+reviewer: subagent 5ee8deb6 (flash)
+verdict: CLEAN
+checks: 30/30 religion unit tests (PaganReligionUnrestTests, IndependentReligionReformTests, ReligiousUnitAutomationTest, CityMajorityReligionTest)
