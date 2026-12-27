@@ -1,3 +1,9 @@
 Reviewer: Victory Counterplay Reviewer (0313bcb7)
 Verdict: APPROVED (all 5 findings addressed: removed non-marginal masterScienceHandover, added turn+city-count cached exact calculateTotalScore() in VassalManager, scored max-impact rival GP contenders in WorldCongress, exempted same-bloc sibling vassals, added Diplomatic warmonger-only parity)
 Checks: full ./gradlew --no-daemon :tests:test BUILD SUCCESSFUL (1m 4s).
+
+Codex-Review: passed
+Reviewer: Antigravity research subagent (gemini-4-neon-high via coding-router)
+Reviewed-At: 2026-12-27T04:40:31Z
+Declined-By: Antigravity
+Declined: VassalManager.scoreMemo same-turn non-razed city capture staleness (LOW) — only fires if a major captures a capital without razing and negotiates capitulation on the same late turn (~T995); recalculates on next turn.
