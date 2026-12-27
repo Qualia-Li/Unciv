@@ -1,1 +1,6 @@
 reviewed: clean (independent research reviewer dc571b8c; 96 tests passed across WarMotivationTests, UnionVoteTests, CitySaleLuxuryAndTechUnlockTests, DiplomaticMarriageTests, SecurityAutomationTests, DiplomacyVassalAuditFixesTests)
+
+Codex-Review: passed
+Reviewer: Antigravity research subagent (gemini-4-neon-high via coding-router)
+Reviewed-At: 2026-12-27T04:40:31Z
+Fixed: Guarded leaveIfPassed / voteAgainstAndLeaveIfPassed and resolve exit loop with !member.isAtWarWith(target) in f72088fea.
