@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent (gemini-4-neon-high)
+Reviewed-At: 2026-12-28T15:10:25Z
+Fixed: Use 64-bit arithmetic in recordLocalGoldSettlement to match addGold overflow safety; add non-zero settledUncoveredGold clone coverage in DiplomaticSettlementTest
