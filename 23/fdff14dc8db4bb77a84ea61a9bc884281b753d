@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Independent local Codex review (image_research)
+Reviewed-At: 2026-12-30T10:40:49Z
+AtlasFilterTest and desktop compilation passed. GL profiler reproduced 1280 on TextureAtlas.load before the change and recorded zero startup and map errors after it.
