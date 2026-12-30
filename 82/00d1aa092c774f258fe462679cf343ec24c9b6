@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Native independent review
+Reviewed-At: 2026-12-30T06:21:17Z
+WorkerAutomationTest passed after addressing false building unlocks on Plains and counting actual working-city yields.
