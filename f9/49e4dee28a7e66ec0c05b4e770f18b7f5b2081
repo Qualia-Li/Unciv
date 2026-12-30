@@ -1,0 +1,4 @@
+Codex-Review: passed
+Reviewer: Antigravity CLI (gemini-4-neon-high)
+Reviewed-At: 2026-12-30T20:13:44Z
+Fixed: Include action bounds and preserve the zoom target during camera turns.
