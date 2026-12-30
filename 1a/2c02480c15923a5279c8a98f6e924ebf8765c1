@@ -1,0 +1,11 @@
+Codex-Review: passed
+Reviewer: Antigravity research subagent (gemini-4-neon-high)
+Reviewed-At: 2026-12-30T15:02:39Z
+Fixed: Gate escorted/military advance into targetInDanger on protector health >= 50 HP
+Fixed: Restore active escort link if ensureEscortLink unlinks before returning PlanOutcome.WAITING
+Fixed: Call unlinkBlockingEscort for military founders in ensureEscortLink
+Fixed: Resolve queued founder unit name in settlerTurnsToCompletion and precompute sort keys in revalidateQueuedSettlers
+Fixed: Strengthen SettlerAndRepatriationBugTests preconditions to verify delayedCity survives at pending=0
+Declined-By: Antigravity
+Declined: Minor productionOverflow double-counting when aheadCount >= 1 — at most ~1 turn underestimate in non-critical AI queue heuristic; unreachable PerpetualConstruction ahead of Settler since settlerSlot returns true for perpetuals
+Declined: Benign redundant unlinkBlockingEscort cache hits when advancing into targetInDanger — negligible cost and preserves moveSettlerSafelyTowardsResult standalone safety
